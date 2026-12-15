@@ -1,0 +1,17 @@
+# 构建产物
+build/
+dist/
+*.exe
+*.zip
+
+# 运行时生成的本地配置
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 测试/截图临时输出
+shot_*.png
+screenshot_*.png
+font_test.png
